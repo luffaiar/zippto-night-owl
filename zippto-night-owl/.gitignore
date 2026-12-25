@@ -1,0 +1,9 @@
+data/raw/
+data/*.sqlite
+dashboard_data/orders.parquet
+dashboard_data/store_nights.csv
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
